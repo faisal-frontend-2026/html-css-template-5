@@ -1,0 +1,841 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Character Encoding -->
+    <meta charset="UTF-8">
+
+    <!-- Browser Compatibility -->
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+    <!-- Responsive Design -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Website Information -->
+    <meta name="description" content="A modern and responsive website.">
+    <meta name="author" content="Your Name">
+
+    <!-- Website Title -->
+    <title>My Website</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="images/favicon.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS Libraries -->
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link rel="stylesheet" href="css/framwork.css">
+
+<!-- Bootstrap CSS -->
+<link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+    crossorigin="anonymous"
+>
+
+<!-- Main CSS -->
+<link rel="stylesheet" href="css/master.css">
+
+</head>
+<body>
+    
+    <div class="page d-flex">
+        <aside class="sidebar bg-white p-20 p-relative">
+            <h3 class="p-relative txt-c mt-0">M.FAISAL</h3>
+            <ul class="sidebar-menu">
+                <li>
+                    <a class="active d-flex align-center fs-14 c-black red-6 p-10" href="index.html" aria-label="Dashboard">
+                            <i class="fas fa-chart-pie" aria-hidden="true"></i>
+                        <span class="hide-mobile">Dashboard</span>
+                    </a>
+                </li>
+                <li>
+                    <a class="d-flex align-center fs-14 c-black p-10" href="profile.html" aria-label="Profile">
+                            <i class="fas fa-user-circle" aria-hidden="true"></i>
+                        <span class="hide-mobile">Profile</span>
+                    </a>
+                </li>
+                <li>
+                    <a class="d-flex align-center fs-14 c-black p-10" href="settings.html" aria-label="Settings">
+                            <i class="fas fa-sliders-h" aria-hidden="true"></i>
+                        <span>Settings</span>
+                    </a>
+                </li>
+                <li>
+                    <a class="d-flex align-center fs-14 c-black p-10" href="logout.html" aria-label="Logout">
+                            <i class="fas fa-sign-out-alt" aria-hidden="true"></i>
+                        <span>Logout</span>
+                    </a>
+                </li>
+                <li>
+                    <a class="d-flex align-center fs-14 c-black p-10" href="help.html" aria-label="Help">
+                            <i class="fas fa-life-ring" aria-hidden="true"></i>
+                        <span>Help</span>
+                    </a>
+                    </li>
+                    <li>
+                    <a class="d-flex align-center fs-14 c-black p-10" href="contact.html" aria-label="Contact">
+                            <i class="fas fa-envelope-open-text" aria-hidden="true"></i>
+                        <span>Contact</span>
+                    </a>
+                </li>
+                <li>
+                    <a class="d-flex align-center fs-14 c-black p-10" href="about.html" aria-label="About">
+                        <i class="fas fa-info-circle" aria-hidden="true"></i>
+                        <span>About</span>
+                    </a>
+                    </li>
+                    <li>
+                    <a class="d-flex align-center fs-14 c-black p-10" href="faq.html" aria-label="FAQ">
+                            <i class="fas fa-comments" aria-hidden="true"></i>
+                        <span>FAQ</span>
+                        </a>
+                    </li>
+                    <li>
+                    <a class="d-flex align-center fs-14 c-black p-10" href="terms-of-service.html" aria-label="Terms of Service">
+                            <i class="fas fa-balance-scale" aria-hidden="true"></i>
+                        <span>Terms of Service</span>
+                        </a>
+                    </li>
+                    <li>
+                    <a class="d-flex align-center fs-14 c-black p-10" href="privacy-policy.html" aria-label="Privacy Policy">
+                            <i class="fas fa-shield-alt" aria-hidden="true"></i>
+                        <span>Privacy Policy</span>
+                    </a>
+                </li>
+            </ul>
+        </aside>
+        <div class="content w-full">
+            <!-- Start Head -->
+            <div class="head bg-white p-15 between-flex">
+                <div class="search p-relative">
+                <input class="p-10" type="search" placeholder="Search here" id="search">
+                </div>
+                <div class="icons d-flex align-center">
+                    <span class="notification p-relative">
+                        <i class="far fa-bell fa-lg"></i>
+                    </span>
+                    <img src="images/avatar.png" alt="User Avatar">
+                </div>
+            </div>
+            <!-- End Head -->
+             
+             <h1 class="p-relative">Welcome to the Dashboard</h1>
+           
+<div class="wrapper d-grid gap-20">
+
+    <!-- Start Welcome Widget -->
+    <div class="welcome bg-white rad-10 txt-c-mobile block-mobile">
+
+        <div class="intro p-20 d-flex space-between bg-eee">
+            <div>
+                <h2 class="m-0">Welcome, Faisal</h2>
+                <p class="c-grey mt-5">
+                    Your journey to becoming a professional Front-End Developer starts here.
+                </p>
+            </div>
+
+            <img src="images/welcome.png"
+                 alt="Front-End Developer Welcome Illustration"
+                 class="hide-mobile">
+        </div>
+
+        <img src="images/avatar.png"
+             alt="Faisal's Profile Picture"
+             class="avatar rad-50">
+        <div class="body txt-c d-flex p-20 mt-20 mb-20 black-mobile">
+            <div>
+                Name
+                <span class="d-block c-grey fs-14 mt-10">
+                    M. Faisal
+                </span>
+            </div>
+            <div>
+                Specialization
+                <span class="d-block c-grey fs-14 mt-10">
+                    Front-End Development
+                </span>
+            </div>
+            <div>
+                Current Goal
+                <span class="d-block c-grey fs-14 mt-10">
+                    Becoming a Professional Developer
+                </span>
+            </div>
+        </div>
+        <a href="profile.html"
+           class="visit d-block fs-14  bg-blue c-white w-fit btn-shape">
+            View Profile
+        </a>
+    </div>
+    <!-- End Welcome Widget -->
+<!-- Start Quick Draft Widget -->
+<div class="quick-draft p-20 bg-white rad-10">
+
+    <h2 class="mt-0 mb-10">Quick Draft</h2>
+
+    <p class="mt-0 mb-20 c-grey fs-15">
+        Capture your ideas and keep track of your development tasks.
+    </p>
+
+    <form action="#" class="mt-20">
+
+        <input
+            type="text"
+            id="draft-title"
+            name="draft-title"
+            placeholder="Draft Title"
+            aria-label="Draft Title"
+            class="w-full p-10 mb-10 rad-6 border-solid border-grey"
+        >
+
+        <textarea
+            id="draft-content"
+            name="draft-content"
+            placeholder="Write your ideas, coding notes, or tasks..."
+            aria-label="Draft Content"
+            class="w-full p-10 mb-10 rad-6 border-solid border-grey"
+        ></textarea>
+
+        <input
+            type="submit"
+            value="Save Draft"
+            class="btn-shape bg-blue c-white p-10 rad-6 border-none cursor-pointer"
+        >
+
+    </form>
+
+</div>
+<!-- End Quick Draft Widget -->
+
+<!-- Start Targets -->
+<div class="targets p-20 bg-white rad-10">
+
+    <h2 class="mt-0 mb-10">Targets</h2>
+
+    <p class="mt-0 mb-10 c-grey fs-15">
+        Set your development goals and track your progress.
+    </p>
+
+    <!-- Start Projects Target -->
+    <div class="target-row d-flex align-center mb-20 blue">
+
+        <div class="icon center-flex">
+            <i class="fas fa-code fa-lg c-blue"></i>
+        </div>
+
+        <div class="details w-full">
+            <span class="fs-14 c-grey">Projects</span>
+
+            <span class="d-block mt-5 mb-10 fw-bold">
+                Leon Project
+            </span>
+
+            <div class="progress p-relative mt-10 mb-10"
+                 role="progressbar"
+                 aria-label="Leon Project progress"
+                 aria-valuenow="40"
+                 aria-valuemin="0"
+                 aria-valuemax="100">
+
+                <span class="bg-blue" style="width: 40%">
+                    <span class="bg-blue">40%</span>
+                </span>
+
+            </div>
+        </div>
+
+    </div>
+    <!-- End Projects Target -->
+
+    <!-- Start Career Target -->
+    <div class="target-row d-flex align-center mb-20 orange">
+
+        <div class="icon center-flex">
+            <i class="fas fa-briefcase fa-lg c-orange"></i>
+        </div>
+
+        <div class="details w-full">
+            <span class="fs-14 c-grey">Career</span>
+
+            <span class="d-block mt-5 mb-10 fw-bold">
+                Front-End Developer
+            </span>
+
+            <div class="progress p-relative mt-10 mb-10"
+                 role="progressbar"
+                 aria-label="Career goal progress"
+                 aria-valuenow="60"
+                 aria-valuemin="0"
+                 aria-valuemax="100">
+
+                <span class="bg-orange" style="width: 60%">
+                    <span class="bg-orange">60%</span>
+                </span>
+
+            </div>
+        </div>
+
+    </div>
+    <!-- End Career Target -->
+
+    <!-- Start Skills Target -->
+    <div class="target-row d-flex align-center mb-20 green">
+
+        <div class="icon center-flex">
+            <i class="fas fa-laptop-code fa-lg c-green"></i>
+        </div>
+
+        <div class="details w-full">
+            <span class="fs-14 c-grey">Skills</span>
+
+            <span class="d-block mt-5 mb-10 fw-bold">
+                JavaScript
+            </span>
+
+            <div class="progress p-relative mt-10 mb-10"
+                 role="progressbar"
+                 aria-label="JavaScript learning progress"
+                 aria-valuenow="10"
+                 aria-valuemin="0"
+                 aria-valuemax="100">
+
+                <span class="bg-green" style="width: 10%">
+                    <span class="bg-green">10%</span>
+                </span>
+
+            </div>
+        </div>
+
+    </div>
+    <!-- End Skills Target -->
+
+</div>
+<!-- End Targets -->
+
+<!-- Start Ticket Widget -->
+<div class="ticket p-20 bg-white rad-10">
+
+    <h2 class="mt-0 mb-10">Support Tickets</h2>
+
+    <p class="mt-0 mb-20 c-grey fs-15">
+        Manage your support tickets and track their status.
+    </p>
+
+    <div class="d-flex txt-c gap-20">
+
+        <div class="box p-20 rad-10 fs-13 c-grey">
+            <i class="fas fa-folder-open fa-2x mb-10 c-orange" aria-hidden="true"></i>
+
+            <span class="d-block c-black fw-bold fs-25 mb-5">
+                5
+            </span>
+
+            Open Tickets
+            <p>Total tickets currently open and awaiting response.</p>
+        </div>
+
+        <div class="box p-20 rad-10 fs-13 c-grey">
+            <i class="fas fa-spinner fa-2x mb-10 c-blue" aria-hidden="true"></i>
+
+            <span class="d-block c-black fw-bold fs-25 mb-5">
+                3
+            </span>
+
+            In Progress
+            <p>Tickets currently being handled by the support team.</p>
+        </div>
+
+        <div class="box p-20 rad-10 fs-13 c-grey">
+            <i class="fas fa-check-circle fa-2x mb-10 c-green" aria-hidden="true"></i>
+
+            <span class="d-block c-black fw-bold fs-25 mb-5">
+                12
+            </span>
+
+            Resolved Tickets
+            <p>Tickets successfully resolved by the support team.</p>
+        </div>
+        <div class="box p-20 rad-10 fs-13 c-grey" style="flex: 1;">
+            <i class="fas fa-clock fa-2x mb-10 c-orange" aria-hidden="true"></i>
+
+            <span class="d-block c-black fw-bold fs-25 mb-5">
+                4
+            </span>
+
+            Pending Tickets
+            <p>Tickets waiting for a team assignment or response.</p>
+        </div>
+    </div>
+
+</div>
+<!-- End Ticket Widget -->
+
+
+<!-- Start Latest News -->
+<div class="latest-news p-20 bg-white rad-10 txt-c-mobile block-mobile">
+
+    <h2 class="mt-0 mb-20">Latest News</h2>
+
+    <!-- News Item 1 -->
+    <div class="news-row d-flex align-center">
+        <div class="news-icon center-flex rad-6">
+            <img src="images/web-1.png" alt="JavaScript development">
+        </div>
+
+        <div class="info">
+            <h3 class="mt-0 mb-5">JavaScript Updates</h3>
+            <p class="c-grey fs-14 m-0">
+                Discover the latest JavaScript features and improvements
+                that make web development more efficient.
+            </p>
+        </div>
+
+        <div class="btn-shape bg-eee fs-13 label">2 Days Ago</div>
+    </div>
+
+    <!-- News Item 2 -->
+    <div class="news-row d-flex align-center">
+        <div class="news-icon center-flex rad-6">
+            <img src="images/web-2.png" alt="Responsive web design">
+        </div>
+
+        <div class="info">
+            <h3 class="mt-0 mb-5">Responsive Web Design</h3>
+            <p class="c-grey fs-14 m-0">
+                Explore modern techniques for building websites
+                that work smoothly across all screen sizes.
+            </p>
+        </div>
+
+        <div class="btn-shape bg-eee fs-13 label">4 Days Ago</div>
+    </div>
+
+    <!-- News Item 3 -->
+    <div class="news-row d-flex align-center">
+        <div class="news-icon center-flex rad-6">
+            <img src="images/web-3.jpg" alt="Web security">
+        </div>
+
+        <div class="info">
+            <h3 class="mt-0 mb-5">Web Security Essentials</h3>
+            <p class="c-grey fs-14 m-0">
+                Learn essential security practices to protect websites
+                and keep user information safe.
+            </p>
+        </div>
+
+        <div class="btn-shape bg-eee fs-13 label">1 Week Ago</div>
+    </div>
+
+    <!-- News Item 4 -->
+    <div class="news-row d-flex align-center">
+        <div class="news-icon center-flex rad-6">
+            <img src="images/web-4.jpg" alt="Artificial intelligence in development">
+        </div>
+
+        <div class="info">
+            <h3 class="mt-0 mb-5">AI in Web Development</h3>
+            <p class="c-grey fs-14 m-0">
+                See how artificial intelligence tools are changing
+                the way developers build and improve websites.
+            </p>
+        </div>
+
+        <div class="btn-shape bg-eee fs-13 label">2 Weeks Ago</div>
+    </div>
+
+</div>
+<!-- End Latest News -->
+<!-- Start Tasks -->
+<div class="tasks p-20 bg-white rad-10">
+
+    <h2 class="mt-0 mb-20">Latest Tasks</h2>
+
+    <!-- Task 1 -->
+    <div class="task-row between-flex">
+        <div class="info">
+            <h3 class="mt-0 mb-5 fs-15">Complete JavaScript Practice</h3>
+            <p class="m-0 c-grey">Solve practical exercises on functions and arrays</p>
+        </div>
+        <i class="fas fa-code delete" title="JavaScript task" aria-label="JavaScript task"></i>
+    </div>
+
+    <!-- Task 2 -->
+    <div class="task-row between-flex">
+        <div class="info">
+            <h3 class="mt-0 mb-5 fs-15">Build a Responsive Layout</h3>
+            <p class="m-0 c-grey">Create a flexible layout using CSS Grid and Flexbox</p>
+        </div>
+        <i class="fas fa-laptop-code delete" title="Responsive layout task" aria-label="Responsive layout task"></i>
+    </div>
+
+    <!-- Task 3 -->
+    <div class="task-row between-flex">
+        <div class="info">
+            <h3 class="mt-0 mb-5 fs-15">Improve Website Accessibility</h3>
+            <p class="m-0 c-grey">Add semantic HTML and accessible descriptions</p>
+        </div>
+        <i class="fas fa-universal-access delete" title="Accessibility task" aria-label="Accessibility task"></i>
+    </div>
+
+    <!-- Task 4 -->
+    <div class="task-row between-flex">
+        <div class="info">
+            <h3 class="mt-0 mb-5 fs-15">Review Project Code</h3>
+            <p class="m-0 c-grey">Organize CSS files and remove unnecessary code</p>
+        </div>
+        <i class="fas fa-code-branch delete" title="Code review task" aria-label="Code review task"></i>
+    </div>
+
+    <!-- Task 5 -->
+    <div class="task-row between-flex">
+        <div class="info">
+            <h3 class="mt-0 mb-5 fs-15">Publish a New Project</h3>
+            <p class="m-0 c-grey">Upload the completed project to GitHub Pages</p>
+        </div>
+        <i class="fas fa-cloud-upload-alt delete" title="Publish project task" aria-label="Publish project task"></i>
+    </div>
+
+</div>
+<!-- End Tasks -->
+<!-- Start Top Search Word Widget -->
+ <div class="search-items p-20 bg-white rad-10">
+    <h2 class="mt-0 mb-20">Top Search Items</h2>
+    <div class="items-head d-flex space-between c-grey mb-10">
+        <div>Keyword</div>
+        <div>Search Count</div>
+    </div>
+    <div class="items d-flex space-between pt-15 pb-15">
+        <span>programming</span>
+        <span class="bg-eee fa-13 brn-shape">150</span>
+    </div>
+        <div class="items d-flex space-between pt-15 pb-15">
+        <span>JavaScript</span>
+        <span class="bg-eee fa-13 brn-shape">203</span>
+    </div>
+        <div class="items d-flex space-between pt-15 pb-15">
+        <span>PHP</span>
+        <span class="bg-eee fa-13 brn-shape">160</span>
+    </div>
+        <div class="items d-flex space-between pt-15 pb-15">
+        <span>Code</span>
+        <span class="bg-eee fa-13 brn-shape">130</span>
+    </div>
+        <div class="items d-flex space-between pt-15 pb-15">
+        <span>Design</span>
+        <span class="bg-eee fa-13 brn-shape">123</span>
+    </div>
+        <div class="items d-flex space-between pt-15 pb-15">
+        <span>Logic</span>
+        <span class="bg-eee fa-13 brn-shape">100</span>
+    </div>
+ </div>
+ <!-- End Top Search Word Widget -->
+  <!-- Start Latest Uploads -->
+   <div class="latest-uploads p-20 bg-white rad-10"></div>
+   <h2 class="mt-0 mb-20">Latest Uploads</h2>
+   <ul class="m-0">
+    <li class="between-flex pb-10 mb-10">
+        <div class="d-flex align-center">
+            <img src="images/welcome.png" alt="Upload 1" class="mr-10" width="100" height="100">
+        </div>
+        <div>
+            <span class="d-black ff-aa">My-file-pdf</span>
+            <span class="c-grey fs-15 ff-aa">FAISAL</span>
+        </div>
+        <div class="bg-eee btn-shape fs-13 file-size">2.9mb</div>
+    </li>
+        <li class="between-flex pb-10 mb-10">
+        <div class="d-flex align-center">
+            <img src="images/welcome.png" alt="Upload 1" class="mr-10" width="100" height="100">
+        </div>
+        <div>
+            <span class="d-black ff-aa">My-file-pdf</span>
+            <span class="c-grey fs-15 ff-aa">FAISAL</span>
+        </div>
+        <div class="bg-eee btn-shape fs-13 file-size">2.9mb</div>
+    </li>
+        <li class="between-flex pb-10 mb-10">
+        <div class="d-flex align-center">
+            <img src="images/welcome.png" alt="Upload 1" class="mr-10" width="100" height="100">
+        </div>
+        <div>
+            <span class="d-black ff-aa">My-file-pdf</span>
+            <span class="c-grey fs-15 ff-aa">FAISAL</span>
+        </div>
+        <div class="bg-eee btn-shape fs-13 file-size">2.9mb</div>
+    </li>
+        <li class="between-flex pb-10 mb-10">
+        <div class="d-flex align-center">
+            <img src="images/welcome.png" alt="Upload 1" class="mr-10" width="100" height="100">
+        </div>
+        <div>
+            <span class="d-black ff-aa">My-file-pdf</span>
+            <span class="c-grey fs-15 ff-aa">FAISAL</span>
+        </div>
+        <div class="bg-eee btn-shape fs-13 file-size">2.9mb</div>
+    </li>
+        <li class="between-flex pb-10 mb-10">
+        <div class="d-flex align-center">
+            <img src="images/welcome.png" alt="Upload 1" class="mr-10" width="100" height="100">
+        </div>
+        <div>
+            <span class="d-black ff-aa">My-file-pdf</span>
+            <span class="c-grey fs-15 ff-aa">FAISAL</span>
+        </div>
+        <div class="bg-eee btn-shape fs-13 file-size">2.9mb</div>
+    </li>
+   </ul>
+   <!-- End Latest Uploads -->
+<!-- Start Last Project Progress Widget -->
+ <div class="last-project p-20 bg-white rad-10 p-relative">
+    <h2 class="mt-0 mb-20">Last Project Progress</h2>
+    <ul class="m-0 p-relative">
+        <li class="mt-25 d-flex align-center done">Got The Project</li>
+        <li class="mt-25 d-flex align-center done">Start The Project</li>
+        <li class="mt-25 d-flex align-center done">The Project About To Finish</li>
+        <li class="mt-25 d-flex align-center current">Test The Project</li>
+        <li class="mt-25 d-flex align-center">Finish The Project & Get Money</li>
+    </ul>
+    <img src="images/pexels-pixabay-73871.jpg" alt="Project Progress Illustration" class="launch-icon hide-mobile">
+ </div>
+ <!-- End Last Project Progress Widget -->
+<!-- Start Reminder Widget -->
+<div class="reminders p-20 bg-white rad-10 p-relative">
+    <h2 class="mt-0 mb-25">Reminders</h2>
+    <ul class="m-0">
+        <li class="d-flex align-center mt-15">
+            <span class="key bg-blue mr-15 d-block"></span>
+            <div class="pl-15 blue">
+                <span class="fs-13 c-grey">JavaScript Practice</span>
+                <p class="fs-14 fw-bold mt-0 mb-5">Complete Functions and Arrays Exercises</p>
+                <span class="fs-13 c-grey">Today at 10:00 AM</span>
+            </div>
+        </li>
+        <li class="d-flex align-center mt-15">
+            <span class="key bg-green mr-15 d-block"></span>
+            <div class="pl-15 green">
+                <span class="fs-13 c-grey">CSS Learning Session</span>
+                <p class="fs-14 fw-bold mt-0 mb-5">Study Advanced CSS Selectors</p>
+                <span class="fs-13 c-grey">Today at 2:00 PM</span>
+            </div>
+        </li>
+        <li class="d-flex align-center mt-15">
+            <span class="key bg-orange mr-15 d-block"></span>
+            <div class="pl-15 orange">
+                <span class="fs-13 c-grey">Project Development</span>
+                <p class="fs-14 fw-bold mt-0 mb-5">Finish the Responsive Dashboard</p>
+                <span class="fs-13 c-grey">Tomorrow at 11:00 AM</span>
+            </div>
+        </li>
+        <li class="d-flex align-center mt-15">
+            <span class="key bg-red mr-15 d-block"></span>
+            <div class="pl-15 red">
+                <span class="fs-13 c-grey">GitHub Project Update</span>
+                <p class="fs-14 fw-bold mt-0 mb-5">Publish the Latest Project Version</p>
+                <span class="fs-13 c-grey">Tomorrow at 4:00 PM</span>
+            </div>
+        </li>
+    </ul>
+</div>
+<!-- End Reminder Widget -->
+ <!-- Start Latest Post Widget -->
+  <div class="latest-post p-20 bg-white rad-10 p-relative">
+    <h2 class="mt-0 mb-25">Latest Posts</h2>
+    <div class="top d-flex align-center">
+        <img src="images/welcome.png" alt="Post 1" class="avatar mr-15">
+        <div class="info">
+            <span class="d-block mb-5 fw-bold">M.FAISAL</span>
+            <p class="c-grey">Posted a new article on Front-End Development</p>
+        </div>
+    </div>
+    <div class="post-content txt-c-mobile pt-20 pb-20 mt-20 mb-20 ">
+        Front-End Development is an exciting field that combines creativity and technical skills. 
+        Stay updated with the latest trends and best practices to enhance your web development journey.
+    </div>
+    <div class="post-stats between-flex c-grey">
+        <i class="far fa-heart"></i>
+        <span>1.8k</span>
+    </div>
+        <div class="post-stats between-flex c-grey">
+        <i class="far fa-comments"></i>
+        <span>500k</span>
+    </div>
+  </div>
+  <!-- End Latest Post Widget -->
+   <!-- Start Social Media Stats Widget -->
+    <div class="social-media p-20 bg-white rad-10 p-relative">
+        <h2 class="mt-0 mb-25">Social Media Stats</h2>
+        <div class="box twitter p-15 p-relative mb-10 between-flex">
+            <i class="fab fa-twitter fa-2x c-white h-full center-flex"></i>
+            <span> 90K Followers </span>
+            <a href="#" class="fs-13 btn-shape c-white">Follow</a>
+        </div>
+<div class="box github p-15 p-relative mb-10 between-flex">
+    <i class="fab fa-github fa-2x c-white h-full center-flex"></i>
+    <span> 25K Stars </span>
+    <a href="#" class="fs-13 btn-shape c-white">Visit</a>
+</div>
+
+<div class="box youtube p-15 p-relative mb-10 between-flex">
+    <i class="fab fa-youtube fa-2x c-white h-full center-flex"></i>
+    <span> 120K Subscribers </span>
+    <a href="#" class="fs-13 btn-shape c-white">Subscribe</a>
+</div>
+
+<div class="box linkedin p-15 p-relative mb-10 between-flex">
+    <i class="fab fa-linkedin fa-2x c-white h-full center-flex"></i>
+    <span> 45K Connections </span>
+    <a href="#" class="fs-13 btn-shape c-white">Connect</a>
+</div>
+
+<div class="box discord p-15 p-relative mb-10 between-flex">
+    <i class="fab fa-discord fa-2x c-white h-full center-flex"></i>
+    <span> 18K Members </span>
+    <a href="#" class="fs-13 btn-shape c-white">Join</a>
+</div>
+        </div>
+    <!-- End Social Media Stats Widget -->
+<!-- Start Project Table -->
+<div class="project-table p-20 bg-white rad-10 p-relative">
+    <h2 class="mt-0 mb-25">Project Table</h2>
+    <div class="responsive-table">
+        <table class="fs-15 w-full">
+            <thead>
+                <tr>
+                    <th scope="col">Project</th>
+                    <th scope="col">Client</th>
+                    <th scope="col">Progress</th>
+                    <th scope="col">Deadline</th>
+                    <th scope="col">Team</th>
+                    <th scope="col">Status</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="project-name">Leon Project</td>
+                    <td>Faisal</td>
+                    <td>
+                        <div class="project-progress">
+                            <div class="progress-track" role="progressbar" aria-label="Leon Project progress" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100">
+                                <span style="width: 40%"></span>
+                            </div>
+                            <span class="progress-value">40%</span>
+                        </div>
+                    </td>
+                    <td><time datetime="2024-07-15">Jul 15, 2024</time></td>
+                    <td>
+                        <div class="project-team" aria-label="4 team members">
+                            <img src="images/avatar.png" alt="">
+                            <img src="images/avatar.png" alt="">
+                            <img src="images/avatar.png" alt="">
+                            <img src="images/avatar.png" alt="">
+                        </div>
+                    </td>
+                    <td><span class="project-status status-in-progress">In Progress</span></td>
+                </tr>
+                <tr>
+                    <td class="project-name">Dashboard Redesign</td>
+                    <td>Faisal</td>
+                    <td>
+                        <div class="project-progress">
+                            <div class="progress-track" role="progressbar" aria-label="Dashboard Redesign progress" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100">
+                                <span style="width: 100%"></span>
+                            </div>
+                            <span class="progress-value">100%</span>
+                        </div>
+                    </td>
+                    <td><time datetime="2024-06-30">Jun 30, 2024</time></td>
+                    <td>
+                        <div class="project-team" aria-label="4 team members">
+                            <img src="images/avatar.png" alt="">
+                            <img src="images/avatar.png" alt="">
+                            <img src="images/avatar.png" alt="">
+                            <img src="images/avatar.png" alt="">
+                        </div>
+                    </td>
+                    <td><span class="project-status status-completed">Completed</span></td>
+                </tr>
+                <tr>
+                    <td class="project-name">Website Optimization</td>
+                    <td>Faisal</td>
+                    <td>
+                        <div class="project-progress">
+                            <div class="progress-track" role="progressbar" aria-label="Website Optimization progress" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100">
+                                <span style="width: 60%"></span>
+                            </div>
+                            <span class="progress-value">60%</span>
+                        </div>
+                    </td>
+                    <td><time datetime="2024-08-10">Aug 10, 2024</time></td>
+                    <td>
+                        <div class="project-team" aria-label="4 team members">
+                            <img src="images/avatar.png" alt="">
+                            <img src="images/avatar.png" alt="">
+                            <img src="images/avatar.png" alt="">
+                            <img src="images/avatar.png" alt="">
+                        </div>
+                    </td>
+                    <td><span class="project-status status-in-progress">In Progress</span></td>
+                </tr>
+                <tr>
+                    <td class="project-name">Mobile App Development</td>
+                    <td>Faisal</td>
+                    <td>
+                        <div class="project-progress">
+                            <div class="progress-track" role="progressbar" aria-label="Mobile App Development progress" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100">
+                                <span style="width: 0%"></span>
+                            </div>
+                            <span class="progress-value">0%</span>
+                        </div>
+                    </td>
+                    <td><time datetime="2024-09-01">Sep 1, 2024</time></td>
+                    <td>
+                        <div class="project-team" aria-label="4 team members">
+                            <img src="images/avatar.png" alt="">
+                            <img src="images/avatar.png" alt="">
+                            <img src="images/avatar.png" alt="">
+                            <img src="images/avatar.png" alt="">
+                        </div>
+                    </td>
+                    <td><span class="project-status status-pending">Pending</span></td>
+                </tr>
+                <tr>
+                    <td class="project-name">E-commerce Platform</td>
+                    <td>Faisal</td>
+                    <td>
+                        <div class="project-progress">
+                            <div class="progress-track" role="progressbar" aria-label="E-commerce Platform progress" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
+                                <span style="width: 75%"></span>
+                            </div>
+                            <span class="progress-value">75%</span>
+                        </div>
+                    </td>
+                    <td><time datetime="2024-07-25">Jul 25, 2024</time></td>
+                    <td>
+                        <div class="project-team" aria-label="4 team members">
+                            <img src="images/avatar.png" alt="">
+                            <img src="images/avatar.png" alt="">
+                            <img src="images/avatar.png" alt="">
+                            <img src="images/avatar.png" alt="">
+                        </div>
+                    </td>
+                    <td><span class="project-status status-in-progress">In Progress</span></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+<!-- End Project Table -->
+</div>
+</div>
+</div>
+</body>
+</html>

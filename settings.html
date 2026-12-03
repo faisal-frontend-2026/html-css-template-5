@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Character Encoding -->
+    <meta charset="UTF-8">
+
+    <!-- Browser Compatibility -->
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+    <!-- Responsive Design -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Website Information -->
+    <meta name="description" content="A modern and responsive website.">
+    <meta name="author" content="Your Name">
+
+    <!-- Website Title -->
+    <title>Settings</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="images/favicon.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS Libraries -->
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link rel="stylesheet" href="css/framwork.css">
+
+<!-- Bootstrap CSS -->
+<link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+    crossorigin="anonymous"
+>
+
+<!-- Main CSS -->
+<link rel="stylesheet" href="css/master.css">
+
+</head>
+<body>
+    
+    <div class="page d-flex">
+        <aside class="sidebar bg-white p-20 p-relative">
+            <h3 class="p-relative txt-c mt-0">M.FAISAL</h3>
+            <ul class="sidebar-menu">
+                <li>
+                    <a class="d-flex align-center fs-14 c-black red-6 p-10" href="index.html" aria-label="Dashboard">
+                            <i class="fas fa-chart-pie" aria-hidden="true"></i>
+                        <span class="hide-mobile">Dashboard</span>
+                    </a>
+                </li>
+                <li>
+                    <a class="d-flex align-center fs-14 c-black p-10" href="profile.html" aria-label="Profile">
+                            <i class="fas fa-user-circle" aria-hidden="true"></i>
+                        <span class="hide-mobile">Profile</span>
+                    </a>
+                </li>
+                <li>
+                    <a class="active d-flex align-center fs-14 c-black p-10" href="settings.html" aria-label="Settings" aria-current="page">
+                            <i class="fas fa-sliders-h" aria-hidden="true"></i>
+                        <span>Settings</span>
+                    </a>
+                </li>
+                <li>
+                    <a class="d-flex align-center fs-14 c-black p-10" href="logout.html" aria-label="Logout">
+                            <i class="fas fa-sign-out-alt" aria-hidden="true"></i>
+                        <span>Logout</span>
+                    </a>
+                </li>
+                <li>
+                    <a class="d-flex align-center fs-14 c-black p-10" href="help.html" aria-label="Help">
+                            <i class="fas fa-life-ring" aria-hidden="true"></i>
+                        <span>Help</span>
+                    </a>
+                    </li>
+                    <li>
+                    <a class="d-flex align-center fs-14 c-black p-10" href="contact.html" aria-label="Contact">
+                            <i class="fas fa-envelope-open-text" aria-hidden="true"></i>
+                        <span>Contact</span>
+                    </a>
+                </li>
+                <li>
+                    <a class="d-flex align-center fs-14 c-black p-10" href="about.html" aria-label="About">
+                        <i class="fas fa-info-circle" aria-hidden="true"></i>
+                        <span>About</span>
+                    </a>
+                    </li>
+                    <li>
+                    <a class="d-flex align-center fs-14 c-black p-10" href="faq.html" aria-label="FAQ">
+                            <i class="fas fa-comments" aria-hidden="true"></i>
+                        <span>FAQ</span>
+                        </a>
+                    </li>
+                    <li>
+                    <a class="d-flex align-center fs-14 c-black p-10" href="terms-of-service.html" aria-label="Terms of Service">
+                            <i class="fas fa-balance-scale" aria-hidden="true"></i>
+                        <span>Terms of Service</span>
+                        </a>
+                    </li>
+                    <li>
+                    <a class="d-flex align-center fs-14 c-black p-10" href="privacy-policy.html" aria-label="Privacy Policy">
+                            <i class="fas fa-shield-alt" aria-hidden="true"></i>
+                        <span>Privacy Policy</span>
+                    </a>
+                </li>
+            </ul>
+        </aside>
+        <div class="content w-full">
+            <!-- Start Head -->
+            <div class="head bg-white p-15 between-flex">
+                <div class="search p-relative">
+                <input class="p-10" type="search" placeholder="Search here" id="search">
+                </div>
+                <div class="icons d-flex align-center">
+                    <span class="notification p-relative">
+                        <i class="far fa-bell fa-lg"></i>
+                    </span>
+                    <img src="images/avatar.png" alt="User Avatar">
+                </div>
+            </div>
+            <!-- End Head -->
+             
+             <h1 class="p-relative">Settings</h1>
+             <main class="settings-page" aria-label="Account settings">
+                <!-- Start Settings Box -->
+                <section class="settings-card">
+                    <div class="settings-card-heading">
+                        <span class="settings-icon appearance-icon" aria-hidden="true"><i class="fas fa-palette"></i></span>
+                        <div>
+                            <h2>Appearance</h2>
+                            <p>Make your workspace feel more comfortable.</p>
+                        </div>
+                    </div>
+                    <div class="setting-row">
+                        <div class="setting-copy">
+                            <span class="setting-title">Dark mode</span>
+                            <p>Use a darker appearance for a more comfortable viewing experience.</p>
+                        </div>
+                        <label class="setting-toggle" aria-label="Enable dark mode">
+                            <input class="toggle-checkbox" type="checkbox" id="darkModeToggle">
+                            <span class="toggle-switch" aria-hidden="true"></span>
+                        </label>
+                    </div>
+                </section>
+                <!-- End Settings Box -->
+
+                <!-- Start Settings Box -->
+                <section class="settings-card">
+                    <div class="settings-card-heading">
+                        <span class="settings-icon account-icon" aria-hidden="true"><i class="fas fa-user"></i></span>
+                        <div>
+                            <h2>General information</h2>
+                            <p>Keep your account details up to date.</p>
+                        </div>
+                    </div>
+                    <div class="settings-form">
+                        <div class="settings-field">
+                            <label for="username">Username</label>
+                            <input type="text" id="username" placeholder="Enter your username" autocomplete="username">
+                        </div>
+                        <div class="settings-field">
+                            <label for="email">Email address</label>
+                            <input type="email" id="email" placeholder="Enter your email" autocomplete="email">
+                        </div>
+                        <div class="settings-field">
+                            <label for="password">Password</label>
+                            <input type="password" id="password" placeholder="Enter your password" autocomplete="current-password">
+                            <a href="#" class="settings-link">Forgot password?</a>
+                        </div>
+                    </div>
+                </section>
+                <!-- End Settings Box -->
+
+                <!-- Start Settings Box -->
+                <section class="settings-card">
+                    <div class="settings-card-heading">
+                        <span class="settings-icon security-icon" aria-hidden="true"><i class="fas fa-shield-alt"></i></span>
+                        <div>
+                            <h2>Security</h2>
+                            <p>Manage your account protection and recovery.</p>
+                        </div>
+                    </div>
+                    <div class="setting-row security-row">
+                        <div class="setting-copy">
+                            <span class="setting-title">Two-factor authentication</span>
+                            <p>Add an extra layer of protection to your account.</p>
+                        </div>
+                        <label class="setting-toggle" aria-label="Enable two-factor authentication">
+                            <input class="toggle-checkbox" type="checkbox" id="twoFactorToggle" checked>
+                            <span class="toggle-switch" aria-hidden="true"></span>
+                        </label>
+                    </div>
+                    <div class="setting-row security-row">
+                        <div class="setting-copy">
+                            <span class="setting-title">Change password</span>
+                            <p>Update your password regularly to keep your account secure.</p>
+                        </div>
+                        <a href="#" class="settings-action">Change</a>
+                    </div>
+                    <div class="setting-row security-row">
+                        <div class="setting-copy">
+                            <span class="setting-title">Security questions</span>
+                            <p>Set up questions to help recover your account if needed.</p>
+                        </div>
+                        <a href="#" class="settings-action settings-action-muted">Set up</a>
+                    </div>
+                </section>
+                <!-- End Settings Box -->
+
+                <!-- Start Social Settings Box -->
+                <section class="settings-card social-settings-card">
+                    <div class="settings-card-heading">
+                        <span class="settings-icon social-icon" aria-hidden="true"><i class="fas fa-share-alt"></i></span>
+                        <div>
+                            <h2>Social profiles</h2>
+                            <p>Add links to your social media profiles.</p>
+                        </div>
+                    </div>
+                    <div class="social-fields">
+                        <div class="social-field twitter-field">
+                            <span class="social-platform-icon" aria-hidden="true"><i class="fab fa-twitter"></i></span>
+                            <input type="url" id="social-twitter" aria-label="Twitter profile URL" placeholder="https://twitter.com/username">
+                        </div>
+                        <div class="social-field facebook-field">
+                            <span class="social-platform-icon" aria-hidden="true"><i class="fab fa-facebook-f"></i></span>
+                            <input type="url" id="social-facebook" aria-label="Facebook profile URL" placeholder="https://facebook.com/username">
+                        </div>
+                        <div class="social-field linkedin-field">
+                            <span class="social-platform-icon" aria-hidden="true"><i class="fab fa-linkedin-in"></i></span>
+                            <input type="url" id="social-linkedin" aria-label="LinkedIn profile URL" placeholder="https://linkedin.com/in/username">
+                        </div>
+                        <div class="social-field youtube-field">
+                            <span class="social-platform-icon" aria-hidden="true"><i class="fab fa-youtube"></i></span>
+                            <input type="url" id="social-youtube" aria-label="YouTube channel URL" placeholder="https://youtube.com/@channel">
+                        </div>
+                    </div>
+                </section>
+                <!-- End Social Settings Box -->
+                <!-- Start Widget Control -->
+                <section class="widget-container p-20 bg-white rad-10">
+                    <h2 class="mt-0 mb-10">Widget Control</h2>
+                    <p class="mb-20">Manage the visibility of widgets on your dashboard.</p>
+                    <div class="control d-flex align-center mb-15">
+                        <input type="checkbox" id="widget1" checked>
+                        <label for="widget1">Widget 1</label>
+                    </div>
+                    <div class="control d-flex align-center mb-15">
+                        <input type="checkbox" id="widget2">
+                        <label for="widget2">Widget 2</label>
+                    </div>
+                    <div class="control d-flex align-center mb-15">
+                        <input type="checkbox" id="widget3" checked>
+                        <label for="widget3">Widget 3</label>
+                    </div>
+                    <div class="control d-flex align-center mb-15">
+                        <input type="checkbox" id="widget4">
+                        <label for="widget4">Widget 4</label>
+                    </div>
+                    <div class="control d-flex align-center mb-15">
+                        <input type="checkbox" id="widget5" checked>
+                        <label for="widget5">Widget 5</label>
+                    </div>
+                    <div class="control d-flex align-center mb-15">
+                        <input type="checkbox" id="widget6">
+                        <label for="widget6">Widget 6</label>
+                    </div>
+                </section>
+                <!-- End Widget Control -->
+                <!-- Start Backup Manager -->
+                <section class="backup-container p-20 bg-white rad-10">
+                    <h2 class="mt-0 mb-10">Backup Manager</h2>
+                    <p class="mb-20">Manage your backups and restore data when needed.</p>
+
+                    <div class="date d-flex align-center mb-15">
+                        <input type="radio" name="time" id="daily" checked>
+                        <label for="daily">Daily</label>
+                    </div>
+
+                    <div class="date d-flex align-center mb-15">
+                        <input type="radio" name="time" id="weekly">
+                        <label for="weekly">Weekly</label>
+                    </div>
+
+                    <div class="date d-flex align-center mb-15">
+                        <input type="radio" name="time" id="monthly">
+                        <label for="monthly">Monthly</label>
+                    </div>
+
+                    <div class="servers d-flex align-center txt-c">
+                        <input type="radio" name="server" id="server1" checked>
+                        <div class="server mb-15 rad-10 w-full">
+                            <label class="d-block m-15" for="server1">
+                                <i class="fas fa-server d-block mb-10" aria-hidden="true"></i>
+                                <span>Server FAISAL 1</span>
+                            </label>
+                        </div>
+
+                        <input type="radio" name="server" id="server2">
+                        <div class="server mb-15 rad-10 w-full">
+                            <label class="d-block m-15" for="server2">
+                                <i class="fas fa-server d-block mb-10" aria-hidden="true"></i>
+                                <span>Server FAISAL 2</span>
+                            </label>
+                        </div>
+
+                        <input type="radio" name="server" id="server3">
+                        <div class="server mb-15 rad-10 w-full">
+                            <label class="d-block m-15" for="server3">
+                                <i class="fas fa-server d-block mb-10" aria-hidden="true"></i>
+                                <span>Server FAISAL 3</span>
+                            </label>
+                        </div>
+                    </div>
+                </section>
+                <!-- End Backup Manager -->
+             </main>
+        </div>
+    </div>
+</body>
+</html>
